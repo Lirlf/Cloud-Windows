@@ -1,4 +1,4 @@
-# 免费 Windows 云桌面（网页版 VNC）- GitHub Actions workflow
+# 免费的 Windows 云桌面（网页版 VNC）- GitHub Actions workflow
 # 说明：GitHub 不提供 Windows 10 的 runner，这里开的是 Windows Server，
 #       桌面体验和 Win10 几乎一样，配置 4 核 16G。
 # 用法：
